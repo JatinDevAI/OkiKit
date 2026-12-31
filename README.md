@@ -26,11 +26,6 @@ I designed and built **OkiKit**, a fast, privacy-first web platform with **63 br
 - **Security:** Password generator, SHA-256/512 hash, HMAC, AES-256-GCM local file encryptor, Duplicate file finder
 - **Calculators & Productivity:** EMI, GST, Compound Interest, Margin/Markup, BMI/BMR, Age, Date difference, Unit converter, Pomodoro timer
 
-## Built With
-- **Frontend:** React, TypeScript, Vite
-- **Browser Processing Engines:** Canvas API, WebGL, WebAudio, WebAssembly codecs (`HEIC`, `TIFF`, `PDF`, `XLSX`, `ZIP`), Web Crypto API
-- **Hosting & Edge:** Cloudflare Pages & Workers
-
 ---
 
 **Live App:** [https://okikit.xyz/](https://okikit.xyz/) · **Author:** [@JatinDevAI](https://github.com/JatinDevAI)
